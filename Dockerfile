@@ -29,7 +29,7 @@ RUN make
 #
 # ------ get latest CA certificates
 #
-FROM alpine:3.24 AS certs
+FROM alpine:3.25 AS certs
 RUN apk --update add ca-certificates
 # this is for debug only Alpine image
 COPY --from=build /go/src/certificator/.bin/github.com/ealebed/admission-webhook-certificator /certificator
